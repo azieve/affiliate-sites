@@ -1,5 +1,5 @@
 {
-  "next_index": 308,
+  "next_index": 309,
   "completed": [
     {
       "index": 1,
@@ -2168,6 +2168,13 @@
       "index": 307,
       "keyword": "LLC tax return due dates",
       "slug": "llc-tax-return-due-dates",
+      "date": "2026-11-29",
+      "skipped": false
+    },
+    {
+      "index": 308,
+      "keyword": "LLC for yoga and pilates studios",
+      "slug": "llc-for-yoga-and-pilates-studios",
       "date": "2026-11-29",
       "skipped": false
     }
