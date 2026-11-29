@@ -1,5 +1,5 @@
 {
-  "next_index": 309,
+  "next_index": 310,
   "completed": [
     {
       "index": 1,
@@ -2175,6 +2175,13 @@
       "index": 308,
       "keyword": "LLC for yoga and pilates studios",
       "slug": "llc-for-yoga-and-pilates-studios",
+      "date": "2026-11-29",
+      "skipped": false
+    },
+    {
+      "index": 309,
+      "keyword": "Michigan LLC annual report requirements",
+      "slug": "michigan-llc-annual-report-requirements",
       "date": "2026-11-29",
       "skipped": false
     }
