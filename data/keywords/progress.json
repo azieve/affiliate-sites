@@ -1,5 +1,5 @@
 {
-  "next_index": 307,
+  "next_index": 308,
   "completed": [
     {
       "index": 1,
@@ -2162,6 +2162,13 @@
       "keyword": "LLC for nutritionists and dietitians",
       "slug": "llc-for-nutritionists-and-dietitians",
       "date": "2026-11-27",
+      "skipped": false
+    },
+    {
+      "index": 307,
+      "keyword": "LLC tax return due dates",
+      "slug": "llc-tax-return-due-dates",
+      "date": "2026-11-29",
       "skipped": false
     }
   ]
