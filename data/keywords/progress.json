@@ -1,5 +1,5 @@
 {
-  "next_index": 310,
+  "next_index": 311,
   "completed": [
     {
       "index": 1,
@@ -2183,6 +2183,13 @@
       "keyword": "Michigan LLC annual report requirements",
       "slug": "michigan-llc-annual-report-requirements",
       "date": "2026-11-29",
+      "skipped": false
+    },
+    {
+      "index": 310,
+      "keyword": "LLC for veterinarians",
+      "slug": "llc-for-veterinarians",
+      "date": "2026-11-30",
       "skipped": false
     }
   ]
