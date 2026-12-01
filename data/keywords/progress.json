@@ -1,5 +1,5 @@
 {
-  "next_index": 313,
+  "next_index": 314,
   "completed": [
     {
       "index": 1,
@@ -2203,6 +2203,13 @@
       "index": 312,
       "keyword": "LLC for doulas and birth workers",
       "slug": "llc-for-doulas-and-birth-workers",
+      "date": "2026-12-01",
+      "skipped": false
+    },
+    {
+      "index": 313,
+      "keyword": "do I need to file taxes for an LLC with no income",
+      "slug": "do-i-need-to-file-taxes-for-an-llc-with-no-income",
       "date": "2026-12-01",
       "skipped": false
     }
