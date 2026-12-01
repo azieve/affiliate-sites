@@ -1,5 +1,5 @@
 {
-  "next_index": 312,
+  "next_index": 313,
   "completed": [
     {
       "index": 1,
@@ -2197,6 +2197,13 @@
       "keyword": "MyCompanyWorks review",
       "slug": "mycompanyworks-review",
       "date": "2026-11-30",
+      "skipped": false
+    },
+    {
+      "index": 312,
+      "keyword": "LLC for doulas and birth workers",
+      "slug": "llc-for-doulas-and-birth-workers",
+      "date": "2026-12-01",
       "skipped": false
     }
   ]
