@@ -1,5 +1,5 @@
 {
-  "next_index": 314,
+  "next_index": 315,
   "completed": [
     {
       "index": 1,
@@ -2211,6 +2211,13 @@
       "keyword": "do I need to file taxes for an LLC with no income",
       "slug": "do-i-need-to-file-taxes-for-an-llc-with-no-income",
       "date": "2026-12-01",
+      "skipped": false
+    },
+    {
+      "index": 314,
+      "keyword": "LLC for speech-language pathologists",
+      "slug": "llc-for-speech-language-pathologists",
+      "date": "2026-12-02",
       "skipped": false
     }
   ]
