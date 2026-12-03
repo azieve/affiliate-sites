@@ -1,5 +1,5 @@
 {
-  "next_index": 316,
+  "next_index": 317,
   "completed": [
     {
       "index": 1,
@@ -2225,6 +2225,13 @@
       "keyword": "Colorado LLC annual report requirements",
       "slug": "colorado-llc-annual-report-requirements",
       "date": "2026-12-02",
+      "skipped": false
+    },
+    {
+      "index": 316,
+      "keyword": "LLC for occupational therapists",
+      "slug": "llc-for-occupational-therapists",
+      "date": "2026-12-03",
       "skipped": false
     }
   ]
