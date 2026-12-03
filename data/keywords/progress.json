@@ -1,5 +1,5 @@
 {
-  "next_index": 317,
+  "next_index": 318,
   "completed": [
     {
       "index": 1,
@@ -2231,6 +2231,13 @@
       "index": 316,
       "keyword": "LLC for occupational therapists",
       "slug": "llc-for-occupational-therapists",
+      "date": "2026-12-03",
+      "skipped": false
+    },
+    {
+      "index": 317,
+      "keyword": "LegalZoom LLC pricing and hidden fees",
+      "slug": "legalzoom-llc-pricing-and-hidden-fees",
       "date": "2026-12-03",
       "skipped": false
     }
