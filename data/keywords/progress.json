@@ -1,5 +1,5 @@
 {
-  "next_index": 318,
+  "next_index": 319,
   "completed": [
     {
       "index": 1,
@@ -2239,6 +2239,13 @@
       "keyword": "LegalZoom LLC pricing and hidden fees",
       "slug": "legalzoom-llc-pricing-and-hidden-fees",
       "date": "2026-12-03",
+      "skipped": false
+    },
+    {
+      "index": 318,
+      "keyword": "LLC for nail salon",
+      "slug": "llc-for-nail-salon",
+      "date": "2026-12-04",
       "skipped": false
     }
   ]
