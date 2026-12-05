@@ -1,5 +1,5 @@
 {
-  "next_index": 320,
+  "next_index": 321,
   "completed": [
     {
       "index": 1,
@@ -2253,6 +2253,13 @@
       "keyword": "does an LLC need a business license",
       "slug": "does-an-llc-need-a-business-license",
       "date": "2026-12-04",
+      "skipped": false
+    },
+    {
+      "index": 320,
+      "keyword": "LLC for lash technicians",
+      "slug": "llc-for-lash-technicians",
+      "date": "2026-12-05",
       "skipped": false
     }
   ]
