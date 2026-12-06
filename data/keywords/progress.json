@@ -1,5 +1,5 @@
 {
-  "next_index": 321,
+  "next_index": 322,
   "completed": [
     {
       "index": 1,
@@ -2259,6 +2259,13 @@
       "index": 320,
       "keyword": "LLC for lash technicians",
       "slug": "llc-for-lash-technicians",
+      "date": "2026-12-05",
+      "skipped": false
+    },
+    {
+      "index": 321,
+      "keyword": "Pennsylvania LLC annual report requirements",
+      "slug": "pennsylvania-llc-annual-report-requirements",
       "date": "2026-12-05",
       "skipped": false
     }
