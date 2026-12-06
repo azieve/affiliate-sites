@@ -1,5 +1,5 @@
 {
-  "next_index": 322,
+  "next_index": 323,
   "completed": [
     {
       "index": 1,
@@ -2267,6 +2267,13 @@
       "keyword": "Pennsylvania LLC annual report requirements",
       "slug": "pennsylvania-llc-annual-report-requirements",
       "date": "2026-12-05",
+      "skipped": false
+    },
+    {
+      "index": 322,
+      "keyword": "LLC for tattoo artists and tattoo shops",
+      "slug": "llc-for-tattoo-artists-and-tattoo-shops",
+      "date": "2026-12-06",
       "skipped": false
     }
   ]
