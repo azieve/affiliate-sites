@@ -1,5 +1,5 @@
 {
-  "next_index": 324,
+  "next_index": 325,
   "completed": [
     {
       "index": 1,
@@ -2281,6 +2281,13 @@
       "keyword": "ZenBusiness pricing plans explained",
       "slug": "zenbusiness-pricing-plans-explained",
       "date": "2026-12-06",
+      "skipped": false
+    },
+    {
+      "index": 324,
+      "keyword": "LLC for makeup artists",
+      "slug": "llc-for-makeup-artists",
+      "date": "2026-12-07",
       "skipped": false
     }
   ]
