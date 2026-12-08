@@ -1,5 +1,5 @@
 {
-  "next_index": 327,
+  "next_index": 328,
   "completed": [
     {
       "index": 1,
@@ -2301,6 +2301,13 @@
       "index": 326,
       "keyword": "LLC for artists selling artwork",
       "slug": "llc-for-artists-selling-artwork",
+      "date": "2026-12-08",
+      "skipped": false
+    },
+    {
+      "index": 327,
+      "keyword": "Virginia LLC annual report requirements",
+      "slug": "virginia-llc-annual-report-requirements",
       "date": "2026-12-08",
       "skipped": false
     }
