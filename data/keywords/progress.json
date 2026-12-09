@@ -1,5 +1,5 @@
 {
-  "next_index": 329,
+  "next_index": 330,
   "completed": [
     {
       "index": 1,
@@ -2315,6 +2315,13 @@
       "index": 328,
       "keyword": "LLC for jewelry business",
       "slug": "llc-for-jewelry-business",
+      "date": "2026-12-09",
+      "skipped": false
+    },
+    {
+      "index": 329,
+      "keyword": "Tailor Brands LLC pricing",
+      "slug": "tailor-brands-llc-pricing",
       "date": "2026-12-09",
       "skipped": false
     }
