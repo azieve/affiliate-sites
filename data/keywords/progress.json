@@ -1,5 +1,5 @@
 {
-  "next_index": 330,
+  "next_index": 331,
   "completed": [
     {
       "index": 1,
@@ -2323,6 +2323,13 @@
       "keyword": "Tailor Brands LLC pricing",
       "slug": "tailor-brands-llc-pricing",
       "date": "2026-12-09",
+      "skipped": false
+    },
+    {
+      "index": 330,
+      "keyword": "LLC for candle business",
+      "slug": "llc-for-candle-business",
+      "date": "2026-12-10",
       "skipped": false
     }
   ]
