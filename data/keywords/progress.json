@@ -1,5 +1,5 @@
 {
-  "next_index": 331,
+  "next_index": 332,
   "completed": [
     {
       "index": 1,
@@ -2329,6 +2329,13 @@
       "index": 330,
       "keyword": "LLC for candle business",
       "slug": "llc-for-candle-business",
+      "date": "2026-12-10",
+      "skipped": false
+    },
+    {
+      "index": 331,
+      "keyword": "LLC naming rules and restrictions",
+      "slug": "llc-naming-rules-and-restrictions",
       "date": "2026-12-10",
       "skipped": false
     }
