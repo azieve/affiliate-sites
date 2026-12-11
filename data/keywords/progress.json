@@ -1,5 +1,5 @@
 {
-  "next_index": 333,
+  "next_index": 334,
   "completed": [
     {
       "index": 1,
@@ -2343,6 +2343,13 @@
       "index": 332,
       "keyword": "LLC for clothing brand",
       "slug": "llc-for-clothing-brand",
+      "date": "2026-12-11",
+      "skipped": false
+    },
+    {
+      "index": 333,
+      "keyword": "Washington LLC annual report requirements",
+      "slug": "washington-llc-annual-report-requirements",
       "date": "2026-12-11",
       "skipped": false
     }
