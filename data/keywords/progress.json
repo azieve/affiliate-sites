@@ -1,5 +1,5 @@
 {
-  "next_index": 332,
+  "next_index": 333,
   "completed": [
     {
       "index": 1,
@@ -2337,6 +2337,13 @@
       "keyword": "LLC naming rules and restrictions",
       "slug": "llc-naming-rules-and-restrictions",
       "date": "2026-12-10",
+      "skipped": false
+    },
+    {
+      "index": 332,
+      "keyword": "LLC for clothing brand",
+      "slug": "llc-for-clothing-brand",
+      "date": "2026-12-11",
       "skipped": false
     }
   ]
