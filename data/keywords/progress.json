@@ -1,5 +1,5 @@
 {
-  "next_index": 334,
+  "next_index": 335,
   "completed": [
     {
       "index": 1,
@@ -2351,6 +2351,13 @@
       "keyword": "Washington LLC annual report requirements",
       "slug": "washington-llc-annual-report-requirements",
       "date": "2026-12-11",
+      "skipped": false
+    },
+    {
+      "index": 334,
+      "keyword": "LLC for florists",
+      "slug": "llc-for-florists",
+      "date": "2026-12-12",
       "skipped": false
     }
   ]
