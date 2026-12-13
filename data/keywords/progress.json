@@ -1,5 +1,5 @@
 {
-  "next_index": 335,
+  "next_index": 336,
   "completed": [
     {
       "index": 1,
@@ -2358,6 +2358,13 @@
       "keyword": "LLC for florists",
       "slug": "llc-for-florists",
       "date": "2026-12-12",
+      "skipped": false
+    },
+    {
+      "index": 335,
+      "keyword": "Northwest Registered Agent $39 LLC formation explained",
+      "slug": "northwest-registered-agent-39-llc-formation-explained",
+      "date": "2026-12-13",
       "skipped": false
     }
   ]
