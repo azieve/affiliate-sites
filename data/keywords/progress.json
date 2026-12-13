@@ -1,5 +1,5 @@
 {
-  "next_index": 336,
+  "next_index": 337,
   "completed": [
     {
       "index": 1,
@@ -2364,6 +2364,13 @@
       "index": 335,
       "keyword": "Northwest Registered Agent $39 LLC formation explained",
       "slug": "northwest-registered-agent-39-llc-formation-explained",
+      "date": "2026-12-13",
+      "skipped": false
+    },
+    {
+      "index": 336,
+      "keyword": "LLC for print on demand business",
+      "slug": "llc-for-print-on-demand-business",
       "date": "2026-12-13",
       "skipped": false
     }
