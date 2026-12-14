@@ -1,5 +1,5 @@
 {
-  "next_index": 337,
+  "next_index": 338,
   "completed": [
     {
       "index": 1,
@@ -2372,6 +2372,13 @@
       "keyword": "LLC for print on demand business",
       "slug": "llc-for-print-on-demand-business",
       "date": "2026-12-13",
+      "skipped": false
+    },
+    {
+      "index": 337,
+      "keyword": "can two businesses have the same LLC name",
+      "slug": "can-two-businesses-have-the-same-llc-name",
+      "date": "2026-12-14",
       "skipped": false
     }
   ]
