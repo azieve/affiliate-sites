@@ -1,5 +1,5 @@
 {
-  "next_index": 338,
+  "next_index": 339,
   "completed": [
     {
       "index": 1,
@@ -2378,6 +2378,13 @@
       "index": 337,
       "keyword": "can two businesses have the same LLC name",
       "slug": "can-two-businesses-have-the-same-llc-name",
+      "date": "2026-12-14",
+      "skipped": false
+    },
+    {
+      "index": 338,
+      "keyword": "LLC for Twitch streamers",
+      "slug": "llc-for-twitch-streamers",
       "date": "2026-12-14",
       "skipped": false
     }
