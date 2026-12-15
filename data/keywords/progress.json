@@ -1,5 +1,5 @@
 {
-  "next_index": 339,
+  "next_index": 340,
   "completed": [
     {
       "index": 1,
@@ -2386,6 +2386,13 @@
       "keyword": "LLC for Twitch streamers",
       "slug": "llc-for-twitch-streamers",
       "date": "2026-12-14",
+      "skipped": false
+    },
+    {
+      "index": 339,
+      "keyword": "New Jersey LLC annual report requirements",
+      "slug": "new-jersey-llc-annual-report-requirements",
+      "date": "2026-12-15",
       "skipped": false
     }
   ]
