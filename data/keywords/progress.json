@@ -1,5 +1,5 @@
 {
-  "next_index": 341,
+  "next_index": 342,
   "completed": [
     {
       "index": 1,
@@ -2400,6 +2400,13 @@
       "keyword": "LLC for OnlyFans creators",
       "slug": "llc-for-onlyfans-creators",
       "date": "2026-12-15",
+      "skipped": false
+    },
+    {
+      "index": 341,
+      "keyword": "how to cancel LegalZoom subscription",
+      "slug": "how-to-cancel-legalzoom-subscription",
+      "date": "2026-12-16",
       "skipped": false
     }
   ]
