@@ -1,5 +1,5 @@
 {
-  "next_index": 342,
+  "next_index": 343,
   "completed": [
     {
       "index": 1,
@@ -2406,6 +2406,13 @@
       "index": 341,
       "keyword": "how to cancel LegalZoom subscription",
       "slug": "how-to-cancel-legalzoom-subscription",
+      "date": "2026-12-16",
+      "skipped": false
+    },
+    {
+      "index": 342,
+      "keyword": "LLC for voice actors",
+      "slug": "llc-for-voice-actors",
       "date": "2026-12-16",
       "skipped": false
     }
