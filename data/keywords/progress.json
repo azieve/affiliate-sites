@@ -1,5 +1,5 @@
 {
-  "next_index": 344,
+  "next_index": 345,
   "completed": [
     {
       "index": 1,
@@ -2420,6 +2420,13 @@
       "index": 343,
       "keyword": "should I trademark my LLC name",
       "slug": "should-i-trademark-my-llc-name",
+      "date": "2026-12-17",
+      "skipped": false
+    },
+    {
+      "index": 344,
+      "keyword": "LLC for actors (loan-out company)",
+      "slug": "llc-for-actors-loan-out-company",
       "date": "2026-12-17",
       "skipped": false
     }
