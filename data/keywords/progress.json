@@ -1,5 +1,5 @@
 {
-  "next_index": 346,
+  "next_index": 347,
   "completed": [
     {
       "index": 1,
@@ -2434,6 +2434,13 @@
       "index": 345,
       "keyword": "Massachusetts LLC annual report requirements",
       "slug": "massachusetts-llc-annual-report-requirements",
+      "date": "2026-12-21",
+      "skipped": false
+    },
+    {
+      "index": 346,
+      "keyword": "LLC for DJs",
+      "slug": "llc-for-djs",
       "date": "2026-12-21",
       "skipped": false
     }
