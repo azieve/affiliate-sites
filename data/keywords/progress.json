@@ -1,5 +1,5 @@
 {
-  "next_index": 345,
+  "next_index": 346,
   "completed": [
     {
       "index": 1,
@@ -2428,6 +2428,13 @@
       "keyword": "LLC for actors (loan-out company)",
       "slug": "llc-for-actors-loan-out-company",
       "date": "2026-12-17",
+      "skipped": false
+    },
+    {
+      "index": 345,
+      "keyword": "Massachusetts LLC annual report requirements",
+      "slug": "massachusetts-llc-annual-report-requirements",
+      "date": "2026-12-21",
       "skipped": false
     }
   ]
