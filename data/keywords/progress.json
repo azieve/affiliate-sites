@@ -1,5 +1,5 @@
 {
-  "next_index": 348,
+  "next_index": 349,
   "completed": [
     {
       "index": 1,
@@ -2448,6 +2448,13 @@
       "index": 347,
       "keyword": "how to cancel ZenBusiness subscription",
       "slug": "how-to-cancel-zenbusiness-subscription",
+      "date": "2026-12-22",
+      "skipped": false
+    },
+    {
+      "index": 348,
+      "keyword": "LLC for film production company",
+      "slug": "llc-for-film-production-company",
       "date": "2026-12-22",
       "skipped": false
     }
