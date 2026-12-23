@@ -1,5 +1,5 @@
 {
-  "next_index": 350,
+  "next_index": 351,
   "completed": [
     {
       "index": 1,
@@ -2462,6 +2462,13 @@
       "index": 349,
       "keyword": "piercing the corporate veil: how to protect your LLC",
       "slug": "piercing-the-corporate-veil-how-to-protect-your-llc",
+      "date": "2026-12-23",
+      "skipped": false
+    },
+    {
+      "index": 350,
+      "keyword": "LLC for web design agency",
+      "slug": "llc-for-web-design-agency",
       "date": "2026-12-23",
       "skipped": false
     }
