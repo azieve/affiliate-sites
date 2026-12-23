@@ -1,5 +1,5 @@
 {
-  "next_index": 349,
+  "next_index": 350,
   "completed": [
     {
       "index": 1,
@@ -2456,6 +2456,13 @@
       "keyword": "LLC for film production company",
       "slug": "llc-for-film-production-company",
       "date": "2026-12-22",
+      "skipped": false
+    },
+    {
+      "index": 349,
+      "keyword": "piercing the corporate veil: how to protect your LLC",
+      "slug": "piercing-the-corporate-veil-how-to-protect-your-llc",
+      "date": "2026-12-23",
       "skipped": false
     }
   ]
