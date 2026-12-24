@@ -1,5 +1,5 @@
 {
-  "next_index": 352,
+  "next_index": 353,
   "completed": [
     {
       "index": 1,
@@ -2476,6 +2476,13 @@
       "index": 351,
       "keyword": "Tennessee LLC annual report requirements",
       "slug": "tennessee-llc-annual-report-requirements",
+      "date": "2026-12-24",
+      "skipped": false
+    },
+    {
+      "index": 352,
+      "keyword": "LLC for digital marketing agency",
+      "slug": "llc-for-digital-marketing-agency",
       "date": "2026-12-24",
       "skipped": false
     }
