@@ -1,5 +1,5 @@
 {
-  "next_index": 353,
+  "next_index": 354,
   "completed": [
     {
       "index": 1,
@@ -2484,6 +2484,13 @@
       "keyword": "LLC for digital marketing agency",
       "slug": "llc-for-digital-marketing-agency",
       "date": "2026-12-24",
+      "skipped": false
+    },
+    {
+      "index": 353,
+      "keyword": "is ZenBusiness Worry-Free Compliance worth it",
+      "slug": "is-zenbusiness-worry-free-compliance-worth-it",
+      "date": "2026-12-25",
       "skipped": false
     }
   ]
