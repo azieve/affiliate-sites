@@ -1,5 +1,5 @@
 {
-  "next_index": 354,
+  "next_index": 355,
   "completed": [
     {
       "index": 1,
@@ -2490,6 +2490,13 @@
       "index": 353,
       "keyword": "is ZenBusiness Worry-Free Compliance worth it",
       "slug": "is-zenbusiness-worry-free-compliance-worth-it",
+      "date": "2026-12-25",
+      "skipped": false
+    },
+    {
+      "index": 354,
+      "keyword": "LLC for translators and interpreters",
+      "slug": "llc-for-translators-and-interpreters",
       "date": "2026-12-25",
       "skipped": false
     }
