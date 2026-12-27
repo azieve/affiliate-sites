@@ -1,5 +1,5 @@
 {
-  "next_index": 356,
+  "next_index": 357,
   "completed": [
     {
       "index": 1,
@@ -2505,6 +2505,13 @@
       "keyword": "commingling funds in an LLC",
       "slug": "commingling-funds-in-an-llc",
       "date": "2026-12-26",
+      "skipped": false
+    },
+    {
+      "index": 356,
+      "keyword": "LLC for virtual assistants",
+      "slug": "llc-for-virtual-assistants",
+      "date": "2026-12-27",
       "skipped": false
     }
   ]
