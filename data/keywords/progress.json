@@ -1,5 +1,5 @@
 {
-  "next_index": 355,
+  "next_index": 356,
   "completed": [
     {
       "index": 1,
@@ -2498,6 +2498,13 @@
       "keyword": "LLC for translators and interpreters",
       "slug": "llc-for-translators-and-interpreters",
       "date": "2026-12-25",
+      "skipped": false
+    },
+    {
+      "index": 355,
+      "keyword": "commingling funds in an LLC",
+      "slug": "commingling-funds-in-an-llc",
+      "date": "2026-12-26",
       "skipped": false
     }
   ]
