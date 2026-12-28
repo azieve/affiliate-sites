@@ -1,5 +1,5 @@
 {
-  "next_index": 358,
+  "next_index": 359,
   "completed": [
     {
       "index": 1,
@@ -2518,6 +2518,13 @@
       "index": 357,
       "keyword": "Indiana LLC annual report requirements",
       "slug": "indiana-llc-annual-report-requirements",
+      "date": "2026-12-28",
+      "skipped": false
+    },
+    {
+      "index": 358,
+      "keyword": "LLC for tax preparers",
+      "slug": "llc-for-tax-preparers",
       "date": "2026-12-28",
       "skipped": false
     }
