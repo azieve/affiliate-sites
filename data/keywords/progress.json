@@ -1,5 +1,5 @@
 {
-  "next_index": 359,
+  "next_index": 360,
   "completed": [
     {
       "index": 1,
@@ -2526,6 +2526,13 @@
       "keyword": "LLC for tax preparers",
       "slug": "llc-for-tax-preparers",
       "date": "2026-12-28",
+      "skipped": false
+    },
+    {
+      "index": 359,
+      "keyword": "fastest LLC formation service (expedited filing compared)",
+      "slug": "fastest-llc-formation-service-expedited-filing-compared",
+      "date": "2026-12-29",
       "skipped": false
     }
   ]
