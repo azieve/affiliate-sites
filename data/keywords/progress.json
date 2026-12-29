@@ -1,5 +1,5 @@
 {
-  "next_index": 360,
+  "next_index": 361,
   "completed": [
     {
       "index": 1,
@@ -2532,6 +2532,13 @@
       "index": 359,
       "keyword": "fastest LLC formation service (expedited filing compared)",
       "slug": "fastest-llc-formation-service-expedited-filing-compared",
+      "date": "2026-12-29",
+      "skipped": false
+    },
+    {
+      "index": 360,
+      "keyword": "LLC for professional organizers",
+      "slug": "llc-for-professional-organizers",
       "date": "2026-12-29",
       "skipped": false
     }
