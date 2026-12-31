@@ -1,5 +1,5 @@
 {
-  "next_index": 363,
+  "next_index": 364,
   "completed": [
     {
       "index": 1,
@@ -2553,6 +2553,13 @@
       "index": 362,
       "keyword": "LLC for SaaS startup (LLC vs C corp)",
       "slug": "llc-for-saas-startup-llc-vs-c-corp",
+      "date": "2026-12-31",
+      "skipped": false
+    },
+    {
+      "index": 363,
+      "keyword": "Minnesota LLC annual report requirements",
+      "slug": "minnesota-llc-annual-report-requirements",
       "date": "2026-12-31",
       "skipped": false
     }
