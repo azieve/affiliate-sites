@@ -1,5 +1,5 @@
 {
-  "next_index": 361,
+  "next_index": 363,
   "completed": [
     {
       "index": 1,
@@ -2540,6 +2540,20 @@
       "keyword": "LLC for professional organizers",
       "slug": "llc-for-professional-organizers",
       "date": "2026-12-29",
+      "skipped": false
+    },
+    {
+      "index": 361,
+      "keyword": "does an LLC protect you from lawsuits",
+      "slug": "does-an-llc-protect-you-from-lawsuits",
+      "date": "2026-12-30",
+      "skipped": false
+    },
+    {
+      "index": 362,
+      "keyword": "LLC for SaaS startup (LLC vs C corp)",
+      "slug": "llc-for-saas-startup-llc-vs-c-corp",
+      "date": "2026-12-31",
       "skipped": false
     }
   ]
