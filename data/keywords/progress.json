@@ -1,5 +1,5 @@
 {
-  "next_index": 364,
+  "next_index": 365,
   "completed": [
     {
       "index": 1,
@@ -2561,6 +2561,13 @@
       "keyword": "Minnesota LLC annual report requirements",
       "slug": "minnesota-llc-annual-report-requirements",
       "date": "2026-12-31",
+      "skipped": false
+    },
+    {
+      "index": 364,
+      "keyword": "LLC for drone pilots",
+      "slug": "llc-for-drone-pilots",
+      "date": "2027-01-01",
       "skipped": false
     }
   ]
